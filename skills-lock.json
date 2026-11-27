@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "cook": {
+      "source": "Leonxlnx/cook",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "cd18a59d498b637bb8cecf640f23ab4c391af59bdda81e42b7b45b279e418d5a"
+    }
+  }
+}
