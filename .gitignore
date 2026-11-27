@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+/node_modules/
+.DS_Store
+
+/.agents/
+/.lavish/
+/cook/
+/test/
+/AGENTS.md
+/CLAUDE.md
+/skills-lock.json
+/README.md
+/AI-PROVIDER-TESTING.md
+/OPENROUTER-TESTING.md

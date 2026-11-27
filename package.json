@@ -1,0 +1,7 @@
+{
+  "name": "taskora-enquiry-demo",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19" },
+  "scripts": { "start": "node --env-file-if-exists=.env start.mjs", "test": "node --test" }
+}
